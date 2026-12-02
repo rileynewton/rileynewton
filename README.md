@@ -8,7 +8,7 @@ quantization and binarization, down to the GPU kernels that run them.
 
 **Grothendieck identity hypersphere binarization** (2026)
 
-A paper with Peter Cowal and Nicholas F. Marshall, under review at TMLR. It builds on
+A paper with Peter Cowal and Nicholas F. Marshall, under review at TMLR ([preprint](https://drive.google.com/file/d/1oEBsG33IMf0fqSrojmcTqdAgwUIwXenW/view), [code](https://github.com/hypersphere-ml/grothendieck-binarization)). It builds on
 [G-Net](https://arxiv.org/abs/2511.21063) (NeurIPS 2025), by Prof. Alireza Aghasi, Prof. Marshall and colleagues. We
 binarize each weight row and input of a linear layer by taking the signs of a random projection, `u ↦ sign(Gu)`, and
 keep their norms in floating point. The paper proves lower bounds on the average error of this binarization, and shows
