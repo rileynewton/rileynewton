@@ -50,12 +50,7 @@ rule.
 
 **Research apparatus** (private, May 2026 to present)
 
-A system that uses language-model agents to automate much of the work on the RL study above and on post-training
-quantization experiments. I designed it and direct its development. I generally choose the questions, set the rules, and
-decide which directions are publishable. A lot of the engineering is in the checks: the system searches its own paper
-library and recent arXiv papers for prior work I might have missed, the job queue won't take an experiment's GPU job
-without a pre-registration, pre-registered results stay sealed until the analysis that reads them is frozen, and any
-claim that leaves the repository is first reviewed by a model from a different family.
+A system that uses language-model agents to carry out much of the work on my RL fine-tuning study and on post-training quantization experiments. Part of the point is to learn how much of a research study AI agents can carry out under strict controls. I designed it, direct its development and operate it, refining it iteration by iteration as results come in; I generally choose the questions, set the rules, and decide which directions are publishable. A lot of the engineering is in the checks: the system searches its own paper library and recent arXiv papers for prior work I might have missed; the job queue won't take an experiment's GPU job without a pre-registration; pre-registered results stay hidden from everyone, me included, until an analysis fixed in advance has been run on them; and any claim that leaves the repository is first reviewed by a model from a different family.
 
 ## Before graduate school
 
